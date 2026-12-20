@@ -1197,6 +1197,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [nanobot](https://github.com/HKUDS/nanobot) - Lightweight personal AI agent with a built-in WebUI, model routing, MCP, and multi-channel chat integrations. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/HKUDS/nanobot?style=social)
 - [ThoughtDAG](https://github.com/chenxiachan/thoughtdag) - Local-first visual LLM workspace where graph edges determine the context sent to the model, with branching, merging, document extraction, and Ollama or OpenAI-compatible endpoint support. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/chenxiachan/thoughtdag?style=social)
 
+- [ChatTable](https://github.com/Garyxie-ing/chattable) - Multi-AI group chat roundtable seating GPT, DeepSeek, Claude and other models at one table, with meeting modes, auto minutes/votes, customizable seats and 21 bilingual roles. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Garyxie-ing/chattable?style=social)
+
 #### Full Self-hosted AI Platforms
 
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - All-in-one RAG + agents platform. ![GitHub stars](https://img.shields.io/github/stars/Mintplex-Labs/anything-llm?style=social)
