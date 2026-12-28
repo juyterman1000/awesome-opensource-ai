@@ -515,6 +515,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 #### Domain-Specific Agents
 
+- [Stormbreaker](https://github.com/x64vbhv/stormbreaker) - Open-source agent skill for authorized anti-obfuscation analysis that recovers real logic by execution, coverage and differential proof. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/x64vbhv/stormbreaker?style=social)
 - [Composio](https://github.com/ComposioHQ/composio) - Tool integration layer for AI agents with 1000+ toolkits, authentication management, and sandboxed workbench. Powers tool use across major frameworks. ![GitHub stars](https://img.shields.io/github/stars/ComposioHQ/composio?style=social)
 - [Langflow](https://github.com/langflow-ai/langflow) - Visual low-code platform for agentic workflows. ![GitHub stars](https://img.shields.io/github/stars/langflow-ai/langflow?style=social)
 - [Dify](https://github.com/langgenius/dify) - Production-ready agentic workflow platform. ![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social)
